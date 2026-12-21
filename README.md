@@ -1,2 +1,2 @@
 # penfightar-privacy-policy
-Privacy Policy for Pen Fight AR
+Privacy Policy And Terms of Service for Pen Fight AR
